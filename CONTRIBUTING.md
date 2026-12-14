@@ -1,7 +1,3 @@
-# Cara Kontribusi
+# Contributing
 
-1. Fork repo target bounty
-2. Branch: git checkout -b fix/bounty-ID
-3. Buat reproduce script
-4. Fix minimal
-5. Push & PR dengan Fixes #ID
+Use local, synthetic examples or issues explicitly allowed by the maintainer. Write a failing regression test, make a minimal patch, rerun the test, and document expected versus actual behavior. Preserve upstream attribution. Never publish private data, credentials, or sensitive details. Report security findings through the project's authorized private disclosure process.

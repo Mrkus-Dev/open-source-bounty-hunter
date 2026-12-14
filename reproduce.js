@@ -1,11 +1,10 @@
-// Template reproduksi bug JS - Mrkus-Dev
-// Usage: node reproduce.js
-console.log("Reproducing bug...");
-
-try {
-  // Tulis kode pemicu bug dari issue di sini
-  // const result = buggyFunction();
-  console.log("Bug NOT reproduced - cek issue lagi");
-} catch (e) {
-  console.error("Bug reproduced:", e.message);
+"use strict";
+// Standalone example of a local regression test, not an external security test.
+const assert = require("node:assert/strict");
+function normalize(value) {
+  return typeof value === "string" ? value.trim() : "";
 }
+assert.equal(normalize(" hello "), "hello");
+assert.equal(normalize(null), "");
+assert.equal(normalize(0), "");
+console.log("PASS: local JavaScript example");

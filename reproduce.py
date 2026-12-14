@@ -1,9 +1,15 @@
-# Template reproduksi bug Python - Mrkus-Dev
-# Usage: python reproduce.py
-print("Reproducing bug...")
+"""Standalone local regression-test example."""
+import unittest
 
-try:
-    # Tulis kode pemicu bug di sini
-    print("Bug NOT reproduced - cek issue lagi")
-except Exception as e:
-    print(f"Bug reproduced: {e}")
+def normalize(value):
+    return value.strip() if isinstance(value, str) else ""
+
+class RegressionTest(unittest.TestCase):
+    def test_whitespace(self):
+        self.assertEqual(normalize(" hello "), "hello")
+    def test_missing(self):
+        self.assertEqual(normalize(None), "")
+        self.assertEqual(normalize(0), "")
+
+if __name__ == "__main__":
+    unittest.main()
